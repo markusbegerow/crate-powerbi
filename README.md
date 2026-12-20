@@ -60,3 +60,15 @@ There are two ways to install the connector:
   ![image](https://github.com/markusbegerow/crate-powerbi/assets/44146279/7459fb0c-4b14-42bb-a6b4-02f4251232a9)
 
   ![image](https://github.com/markusbegerow/crate-powerbi/assets/44146279/3b10ec36-addb-4367-a415-cbf1fcdcc2af)
+
+## License
+
+This project is licensed under the MIT License.
+
+Copyright © 2023-2026 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
+
+## Author
+
+[Markus Begerow](https://www.markus-begerow.de/)

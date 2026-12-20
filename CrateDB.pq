@@ -1,4 +1,8 @@
-﻿// This file contains your Data Connector logic
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2023-2026 Markus Begerow
+// Website: https://www.markus-begerow.de/
+// License: https://github.com/markusbegerow/crate-powerbi/blob/main/LICENSE
+// This file contains your Data Connector logic
 section CrateDB;
 
 [DataSource.Kind="CrateDB", Publish="CrateDB.Publish"]
